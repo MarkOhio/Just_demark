@@ -1,0 +1,17 @@
+# DEMARK (DMark)
+
+> A library of free and open-source websites, apps and ready-made designs by Mark Obosojie Ohio (Mark Ohio), an affordable web developer in Plateau State, Nigeria.
+
+## Projects
+- [DEMARK](https://markohio.github.io/Just_demark/projects/demark/): A searchable library of Mark Ohio’s websites, apps, software and ready-made designs, each with its own shareable page.
+- [LUMEM](https://markohio.github.io/Just_demark/projects/lumem/): It's a site that allows you to run your business, customize the site yourself, make booking processes simpler for the users.
+- [SuperWake](https://markohio.github.io/Just_demark/projects/superwake/): A smart alarm app that makes sure you actually wake up.
+- [BrainFlip](https://markohio.github.io/Just_demark/projects/brainflip/): Flashcards that adapt to how you learn.
+- [DeMark CBT](https://markohio.github.io/Just_demark/projects/demark-cbt/): Computer-based tests for practice and revision.
+- [ShopAll Chatbot](https://markohio.github.io/Just_demark/projects/shopall-chatbot/): A shopping assistant chatbot for online stores.
+- [Omonua's Kitchen](https://markohio.github.io/Just_demark/projects/omonuas-kitchen/): A restaurant website with menu and ordering.
+- [Storefront Template](https://markohio.github.io/Just_demark/projects/storefront-template/): A ready-made online store design you can make your own.
+
+## About
+- [About the developer, services and FAQ](https://markohio.github.io/Just_demark/about/)
+- [Explore all projects](https://markohio.github.io/Just_demark/explore/)
